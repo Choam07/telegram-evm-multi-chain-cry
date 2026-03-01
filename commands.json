@@ -1,0 +1,42 @@
+[
+  {
+    "name": "chain",
+    "file": "src/commands/chain.js"
+  },
+  {
+    "name": "help",
+    "file": "src/commands/help.js"
+  },
+  {
+    "name": "price",
+    "file": "src/commands/price.js"
+  },
+  {
+    "name": "scan",
+    "file": "src/commands/scan.js"
+  },
+  {
+    "name": "settings",
+    "file": "src/commands/settings.js"
+  },
+  {
+    "name": "start",
+    "file": "src/commands/start.js"
+  },
+  {
+    "name": "tx",
+    "file": "src/commands/tx.js"
+  },
+  {
+    "name": "unwatch",
+    "file": "src/commands/unwatch.js"
+  },
+  {
+    "name": "watch",
+    "file": "src/commands/watch.js"
+  },
+  {
+    "name": "watchlist",
+    "file": "src/commands/watchlist.js"
+  }
+]
